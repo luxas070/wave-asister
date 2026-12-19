@@ -1,0 +1,28 @@
+{
+	"geode": "4.0.1",
+	"gd": {
+		"win": "2.2074",
+		"android": "2.2074",
+		"mac": "2.2074"
+	},
+	"id": "tuusuario.waveassist",
+	"name": "Wave Assist",
+	"version": "v1.0.0",
+	"developer": "tuusuario",
+	"description": "La wave se desliza sobre los bloques en vez de morir: sube si tocas uno abajo y baja si tendría que subir demasiado.",
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"name": "Activado",
+			"default": true
+		},
+		"max-correction": {
+			"type": "float",
+			"name": "Corrección máxima",
+			"description": "Cuánto puede moverte (en unidades) para esquivar un bloque. Si necesitas subir más que esto, intenta bajar; si tampoco se puede, mueres normal.",
+			"default": 12.0,
+			"min": 1.0,
+			"max": 30.0
+		}
+	}
+}
